@@ -1,0 +1,9 @@
+project: savantenvs/orjson
+target: fuzz-fragment-default
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-fragment-default/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-fragment-default
+    libfuzzer: true
+    timeout: 30

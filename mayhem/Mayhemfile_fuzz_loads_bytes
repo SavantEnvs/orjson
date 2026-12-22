@@ -1,0 +1,9 @@
+project: savantenvs/orjson
+target: fuzz-loads-bytes
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-loads-bytes/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-loads-bytes
+    libfuzzer: true
+    timeout: 30
